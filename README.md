@@ -1,124 +1,92 @@
 <div align="center">
+  <a href="https://github.com/ekramul-bd">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=EKRAMUL%20ISLAM&fontSize=42&fontAlignY=32&desc=Software%20Engineering%20Student%20%7C%20Aspiring%20AI%20Engineer%20%7C%20Hackathon%20Builder&descAlignY=51&descAlign=50&animation=twinkling" width="100%" alt="Ekramul Islam" />
+  </a>
 
-# Hi, I'm Ekramul Islam 👋
-
-### Software Engineering Student @ COMSATS University Islamabad
-
-**Building toward AI Engineering** · Islamabad, Pakistan
-
-*I build practical software that turns complex data into clear, useful decisions — for farmers, for users, and for communities.*
-
-<br/>
-
-<a href="https://www.linkedin.com/in/ekramul-islam1/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/ekramul-bd">
-  <img src="https://img.shields.io/badge/GitHub-ekramul--bd-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=ekramul-bd&style=for-the-badge&color=0A66C2" alt="Profile views" />
+  [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-333333?style=flat&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/ekramul-islam1/)
+  [![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)](https://github.com/ekramul-bd)
+  [![Profile Views](https://komarev.com/ghpvc/?username=ekramul-bd&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/ekramul-bd)
 
 </div>
 
----
+<!-- Coding GIF -->
+<a href="https://github.com/ekramul-bd"><img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"></a>
 
-## 🚀 About Me
+### About Me
 
-- 🎓 **Software Engineering student** at COMSATS University Islamabad, building toward a career in **AI engineering**
-- 🤖 Interested in **AI for good** — especially where intelligent systems meet real-world problems like agriculture, security, and accessibility
-- 🛰️ I enjoy turning messy, complex data (satellite telemetry, on-chain transactions, user input) into simple guidance people can act on
-- 🌱 Currently learning and building in **AI/ML, cloud (AWS), and Web3 security**
-- 🏆 Hackathon builder — I learn fastest by shipping under pressure, with a team
-- 🌍 **Aspire Leaders Program 2026** graduate and **AWS Campus Ambassador** at COMSATS
-- 💬 Ask me about hackathons, AI integration, AgriTech, or building your first security tool
+Hello! I'm **Ekramul Islam**, a **Software Engineering student at COMSATS University Islamabad** 🇵🇰, building toward a career in **AI engineering**.
+
+I love turning complex data into clear, useful decisions — satellite data into farming guidance, on-chain transactions into risk signals, and ideas into working products at hackathons.
+
+* 🤖 Passionate about **AI for good** — AgriTech, security, and accessibility
+* 🛰️ I enjoy working with real-world data: **NASA Earth Data**, blockchain transactions, and AI model APIs
+* 🏆 I learn fastest by **shipping under pressure** with a team at hackathons
+* 🌍 **Aspire Leaders Program 2026** graduate · **AWS Campus Ambassador** at COMSATS
+
+<br clear="right"/>
+
+- 🔭 I'm currently building **AI-powered tools** and exploring how intelligent systems can serve real communities.
+- 🌱 I'm currently learning **Machine Learning, Generative AI, and cloud architecture on AWS**.
+- 👯 I'm looking to collaborate on **AI for good, AgriTech, and Web3 security** projects.
+- 💬 Ask me about **hackathons, AI integration (Gemma/Gemini), Solana, or building your first security tool**.
+- ⚡ Fun fact: my first in-person hackathon project had an AI co-pilot, AI rival racers, and a negotiation scene with virtual police. 🚗💨
 
 > *"Leadership is defined less by formal titles and more by taking initiative, creating opportunities, and empowering others to drive meaningful change."*
 
 ---
 
-## 🛠️ Tech Stack
+### My Skills & Tech Stack
+
+| Skills Overview | Technologies |
+| :--- | :--- |
+| **Programming Languages** | ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python) ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5) ![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css) |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs) ![Express.js](https://img.shields.io/badge/-Express.js-333333?style=flat&logo=express) ![REST API](https://img.shields.io/badge/-REST%20API-333333?style=flat&logo=fastapi&logoColor=white) |
+| **AI & Data** | ![Google Gemini](https://img.shields.io/badge/-Google%20Gemini-333333?style=flat&logo=googlegemini) ![Gemma](https://img.shields.io/badge/-Gemma%20(Open--Weight%20AI)-333333?style=flat&logo=google) ![NASA Earth Data](https://img.shields.io/badge/-NASA%20Earth%20Data-333333?style=flat&logo=nasa) |
+| **Blockchain** | ![Solana](https://img.shields.io/badge/-Solana-333333?style=flat&logo=solana) ![Solana Web3.js](https://img.shields.io/badge/-Solana%20Web3.js-333333?style=flat&logo=solana) ![Helius RPC](https://img.shields.io/badge/-Helius%20RPC-333333?style=flat&logo=solana) |
+| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/-AWS-333333?style=flat&logo=amazonwebservices) ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github) ![Pytest](https://img.shields.io/badge/-Pytest-333333?style=flat&logo=pytest) |
+
+<br>
+
+---
+
+### My Featured Projects
+
+Here are some of my notable projects. Feel free to explore them!
+
+- [**🛡️ SolanaGuard — Think Before You Sign:**](https://github.com/ekramul-bd/SolanaGuard) A read-only Solana wallet transaction risk analyzer that fetches real Mainnet activity and classifies it into **LOW / REVIEW / HIGH** risk — flagging failed transactions, unknown program interactions, and large SOL transfers. Built with JavaScript, Node.js, Express, Solana Web3.js, and Helius RPC.
+- [**🔐 PassForge:**](https://github.com/ekramul-bd/passforge) A lightweight Python CLI for generating cryptographically secure passwords and scoring password strength out of 100. Standard library only, runs fully locally, with automated pytest tests.
+- **🌾 Kisan Saathi (Build with Google Hackathon, GDGoC COMSATS):** A rainfed-farm companion for wheat farmers in Pothohar, built with Team Green Berets. Turns NASA Earth Data into clear *"yes, wait, or act-now"* guidance with voice-first Urdu advisories, a 7-milestone seasonal roadmap, and leaf photo scanning. Aligned with SDG 2, 6, 12, 13, and 15.
+- **🚗 Amar Baper Rasta (Hacktoberfest '26, MLH):** An interactive multiplayer game built with Team Crack Platoon featuring open-weight Gemma AI — live news feeds, an AI co-pilot, dynamic AI rival racers — plus Graphify workflow tracking and team rooms.
+
+<br>
+
+---
+
+### Hackathons, Leadership & Community
+
+- 🎓 **Aspire Leaders Program 2026** — Completed the 40-hour program by Aspire Institute (Cohort 4): leadership, critical thinking, communication, and social impact.
+- ☁️ **AWS Campus Ambassador** — COMSATS University Islamabad, for AWS Student Community Day Islamabad 2026.
+- 🌾 **Build with Google Hackathon** — GDGoC COMSATS, CUI Tech Fest FA'26, with Team Green Berets.
+- 💻 **Hacktoberfest '26 Hack Day Islamabad** — Powered by Major League Hacking, with Team Crack Platoon. My first in-person hackathon!
+
+<br>
+
+---
+
+### My GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ekramul-bd&show_icons=true&theme=dark&hide_border=true" alt="Ekramul's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekramul-bd&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ekramul-bd&theme=dark&hide_border=true" alt="GitHub streak" />
+</p>
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-
-</div>
-
-**Working with:** AI model integration (Gemma, Gemini) · NASA Earth Data · Solana Web3.js & Helius RPC · REST APIs · CLI tools
-
-**Exploring:** Machine Learning · Generative AI · Cloud architecture on AWS · Open-source collaboration
-
----
-
-## 🌟 Featured Projects
-
-### 🛡️ [SolanaGuard](https://github.com/ekramul-bd/SolanaGuard) — *Think Before You Sign*
-A read-only **Solana wallet transaction risk analyzer**. It fetches real Mainnet transactions, flags failed transactions, unknown program interactions, and unusually large SOL transfers, then classifies activity into **LOW / REVIEW / HIGH** risk — no wallet connection or signing required.
-
-`JavaScript` · `Node.js` · `Express.js` · `Solana Web3.js` · `Helius RPC`
-
-### 🔐 [PassForge](https://github.com/ekramul-bd/passforge)
-A lightweight **Python CLI** for generating cryptographically secure passwords and scoring password strength out of 100. Standard library only, runs fully locally, with automated tests.
-
-`Python` · `secrets` · `CLI` · `Pytest`
-
-### 🌾 Kisan Saathi — *Build with Google Hackathon (GDGoC COMSATS)*
-A rainfed-farm companion for wheat farmers in Pothohar, built with **Team Green Berets**. It turns **NASA Earth Data** — soil moisture, rainfall, thermal/growing degree days, crop conditions — into clear *"yes, wait, or act-now"* guidance, with **voice-first Urdu advisories**, a 7-milestone seasonal roadmap, and leaf photo scanning for pests and disease. Aligned with SDG 2, 6, 12, 13, and 15.
-
-`AgriTech` · `NASA Earth Data` · `AI for Good` · `Voice UX`
-
-### 🚗 Amar Baper Rasta — *Hacktoberfest '26 Hack Day Islamabad (MLH)*
-An interactive multiplayer game built with **Team Crack Platoon** at my first in-person hackathon, featuring open-weight **Gemma** AI integration — live news feeds, an AI co-pilot, dynamic AI rival racers — plus Graphify workflow tracking and team rooms.
-
-`Game Dev` · `Gemma` · `AI Integration` · `Multiplayer`
-
----
-
-## 🏆 Hackathons, Leadership & Community
-
-| | |
-|---|---|
-| 🎓 **Aspire Leaders Program 2026** | Completed the 40-hour program by Aspire Institute (Cohort 4) — leadership, critical thinking, communication, and social impact |
-| ☁️ **AWS Campus Ambassador** | COMSATS University Islamabad, for AWS Student Community Day Islamabad 2026 |
-| 🌾 **Build with Google Hackathon** | GDGoC COMSATS, CUI Tech Fest FA'26 — built Kisan Saathi with Team Green Berets |
-| 💻 **Hacktoberfest '26 Hack Day Islamabad** | Powered by Major League Hacking — built Amar Baper Rasta with Team Crack Platoon |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ekramul-bd&show_icons=true&theme=tokyonight&hide_border=true" alt="Ekramul's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekramul-bd&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always up for talking about **AI engineering, hackathons, AgriTech, Web3 security**, or collaborating on a project that serves real people.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ekramul-islam1/">
-  <img src="https://img.shields.io/badge/LinkedIn-ekramul--islam1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<br/><br/>
-
-*Thanks for stopping by — let's build something meaningful.* 🚀
-
+  <a href="https://www.linkedin.com/in/ekramul-islam1/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=6,11,20&text=Let's%20connect%20and%20build%20something%20meaningful!&section=footer&fontColor=000000&fontSize=24&fontAlignY=82" width="100%" alt="Let's connect" />
+  </a>
 </div>
