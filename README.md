@@ -77,12 +77,12 @@ Here are some of my notable projects. Feel free to explore them!
 ### My GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ekramul-bd&show_icons=true&theme=dark&hide_border=true" alt="Ekramul's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekramul-bd&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ekramul-bd&theme=github_dark" alt="Ekramul's GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ekramul-bd&theme=github_dark" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ekramul-bd&theme=dark&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ekramul-bd&theme=dark&hide_border=true" alt="GitHub streak" />
 </p>
 
 <div align="center">
