@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/ekramul-bd">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=EKRAMUL%20ISLAM&fontSize=42&fontAlignY=32&desc=Software%20Engineering%20Student%20%7C%20Aspiring%20AI%20Engineer%20%7C%20Hackathon%20Builder&descAlignY=51&descAlign=50&animation=twinkling" width="100%" alt="Ekramul Islam" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=EKRAMUL%20ISLAM&fontSize=42&fontAlignY=32&desc=BS%20Software%20Engineering%20%40%20COMSATS%20Islamabad%20%7C%20Fully%20Funded%20Scholar%20%7C%20Python%2C%20JavaScript%20%26%20AI&descAlignY=51&descAlign=50&animation=twinkling" width="100%" alt="Ekramul Islam" />
   </a>
 
   [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-333333?style=flat&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/ekramul-islam1/)
@@ -18,7 +18,7 @@ Hello! I'm **Ekramul Islam**, a **Software Engineering student at COMSATS Univer
 
 I love turning complex data into clear, useful decisions — satellite data into farming guidance, on-chain transactions into risk signals, and ideas into working products at hackathons.
 
-* 🤖 Passionate about **AI for good** — AgriTech, security, and accessibility
+* 🤖 Focus: **AgriTech, Web3 security, and accessibility**
 * 🛰️ I enjoy working with real-world data: **NASA Earth Data**, blockchain transactions, and AI model APIs
 * 🏆 I learn fastest by **shipping under pressure** with a team at hackathons
 * 🌍 **Aspire Leaders Program 2026** graduate · **AWS Campus Ambassador** at COMSATS
@@ -27,7 +27,7 @@ I love turning complex data into clear, useful decisions — satellite data into
 
 - 🔭 I'm currently building **AI-powered tools** and exploring how intelligent systems can serve real communities.
 - 🌱 I'm currently learning **Machine Learning, Generative AI, and cloud architecture on AWS**.
-- 👯 I'm looking to collaborate on **AI for good, AgriTech, and Web3 security** projects.
+- 👯 I'm looking to collaborate on **AgriTech and Web3 security** projects.
 - 💬 Ask me about **hackathons, AI integration (Gemma/Gemini), Solana, or building your first security tool**.
 - ⚡ Fun fact: my first in-person hackathon project had an AI co-pilot, AI rival racers, and a negotiation scene with virtual police. 🚗💨
 
